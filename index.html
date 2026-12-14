@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stellar Transport Ltd</title>
+<meta name="claude:search" content="Company website for a UK road freight forwarder offering full loads, part loads and cross-trade transport across the UK and Europe. Visitors switch between English, German, Polish and French, read services and routes, and prepare a quote request by email or WhatsApp. Deep blue design with a glowing dot-matrix map of Europe, animated route arcs from Southampton and a quick price widget.">
+<meta name="description" content="Stellar Transport Ltd – road freight forwarding across the UK and Europe. Full loads, part loads, cross-trade. Southampton, UK.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#081226);--ink:light-dark(#0a1a33,#eef3fb);--mut:light-dark(#52607a,#a4b1c6);--soft:light-dark(#f3f6fb,#0d1b35);--line:light-dark(#dfe6f0,#1f3152);--blk:#06142b;--acc:#ff4a1c;--blu:#2f6bff;--cy:#38d0ff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Inter",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{letter-spacing:-.025em;font-family:"Inter Tight",system-ui,sans-serif;font-weight:800;line-height:1.02;margin:0 0 .4em;letter-spacing:-.01em}
+h2{font-size:clamp(38px,5vw,60px)}h3{font-size:26px;line-height:1.1}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:10px;text-decoration:none;border:2px solid transparent;cursor:pointer;font:600 16px "Inter",sans-serif;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--acc);color:#fff}.btn.s{border-color:currentColor;color:inherit;background:none}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:#06142bee;backdrop-filter:blur(10px);color:#fff;padding-inline:max(5vw,16px);border-bottom:1px solid #ffffff14}
+nav .in{display:flex;align-items:center;gap:24px;min-height:68px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{flex:none}
+.logo b{display:block;font:800 23px/0.95 "Inter Tight",sans-serif;letter-spacing:.01em}
+.logo small{display:block;font:600 11px/1 "Inter",sans-serif;letter-spacing:.32em;color:#ff4a1c;margin-top:4px}
+.links{display:flex;gap:26px;margin-inline-start:auto;flex-wrap:wrap}
+.links a{text-decoration:none;color:#c9cbd0;font-weight:500}.links a:hover{color:#fff}
+.lang{display:flex;border:1px solid #ffffff30;border-radius:4px;overflow:hidden}
+.lang button{min-width:44px;min-height:40px;border:0;background:none;color:#c9cbd0;font:600 13px "Inter",sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:#06142b}
+@media(max-width:820px){.links{display:none}.lang{margin-inline-start:auto}}
+</style>
+<nav>
+ <div class="in">
+  <a class="logo" href="#top" aria-label="Stellar Transport">
+   <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="6" fill="#ff4a1c"/><path d="M20 6C21.4 15.6 24.4 18.6 34 20 24.4 21.4 21.4 24.4 20 34 18.6 24.4 15.6 21.4 6 20 15.6 18.6 18.6 15.6 20 6Z" fill="#fff"/><path d="M29 7c.4 2.6 1.2 3.4 3.8 3.8-2.6.4-3.4 1.2-3.8 3.8-.4-2.6-1.2-3.4-3.8-3.8 2.6-.4 3.4-1.2 3.8-3.8Z" fill="#fff" opacity=".7"/></svg>
+   <span><b>STELLAR</b><small>TRANSPORT</small></span>
+  </a>
+  <div class="links">
+   <a href="#services" data-i="nav1">Services</a>
+   <a href="#fleet" data-i="nav5">Trailers</a>
+   <a href="#routes" data-i="nav2">Routes</a>
+   <a href="#how" data-i="nav3">How we work</a>
+   <a href="#quote" data-i="nav4">Get a quote</a>
+  </div>
+  <div class="lang" role="group" aria-label="Language">
+   <button id="l-en" data-l="en" aria-pressed="true">EN</button>
+   <button id="l-de" data-l="de" aria-pressed="false">DE</button>
+   <button id="l-pl" data-l="pl" aria-pressed="false">PL</button>
+   <button id="l-fr" data-l="fr" aria-pressed="false">FR</button>
+  </div>
+ </div>
+</nav>
+
+<style>
+.hero{background:radial-gradient(900px 520px at 80% 30%,#123a7a 0%,transparent 70%),radial-gradient(700px 500px at 10% 110%,#0c3f5e 0%,transparent 70%),#06142b;color:#fff;position:relative;overflow:hidden;padding-bottom:clamp(40px,5vw,72px)}
+.hero .mapw{position:absolute;inset:0 -10% 0 28%;opacity:.95;pointer-events:none}
+.hero .mapw svg{width:100%;height:100%}
+.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,5.2vw,68px);margin-bottom:.35em;line-height:1.02}
+.hero p.lead{font-size:clamp(17px,1.4vw,19px);max-width:34em;color:#b9c6dc;margin:0 0 26px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
+.tags span{font-size:13px;color:#cfe0f5;border:1px solid #ffffff2a;padding:6px 12px;border-radius:999px;background:#ffffff0a}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.qc{background:#fff;color:#0a1a33;border-radius:16px;padding:22px;box-shadow:0 30px 80px #0009;display:grid;gap:12px}
+.qc h3{font-size:22px;margin:0}
+.qc .r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.qc label{display:grid;gap:4px;font:600 13px "Inter",sans-serif;color:#52607a}
+.qc input,.qc select{font:16px "Inter",sans-serif;padding:11px 12px;border:1.5px solid #dfe6f0;border-radius:10px;min-height:46px;width:100%;background:#fff;color:#0a1a33}
+.qc .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.qc .seg button{min-height:44px;border:1.5px solid #dfe6f0;background:#fff;border-radius:10px;font:600 14px "Inter",sans-serif;color:#0a1a33;cursor:pointer}
+.qc .seg button[aria-pressed=true]{border-color:#2f6bff;background:#eef3ff;color:#1747c9}
+.qc .btn{justify-content:center;border-radius:10px}
+.qc small{color:#6b7891;font-size:13px}
+.map{width:100%;height:100%;display:block;overflow:visible}
+.map .land{stroke:#9cc4ff40;stroke-width:2.6;stroke-linecap:round;fill:none}
+.map .arc{fill:none;stroke:url(#tr);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:6 7;animation:flow 1.6s linear infinite;animation-delay:var(--d)}
+.map .arc.x{stroke:#38d0ffaa;stroke-width:1.4;stroke-dasharray:3 7}
+.map .nd{fill:#fff}
+.map .hub{fill:#ff4a1c;stroke:#fff;stroke-width:2.5}
+.map .hub2{fill:#ff4a1c44;animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.map .lb text{fill:#dbe7f7;font:600 14px "Inter",sans-serif;paint-order:stroke;stroke:#06142b;stroke-width:4px}
+@keyframes flow{to{stroke-dashoffset:-26}}
+@keyframes pulse{0%{transform:scale(.6);opacity:1}100%{transform:scale(2.2);opacity:0}}
+@media(max-width:940px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .mapw{inset:auto -20% 0 -20%;height:60%;opacity:.5}}
+</style>
+<header class="band hero" id="top">
+ <div class="mapw"><svg class="map" viewBox="-40 -10 860 715" role="img" aria-label="Map of Europe with transport routes from Southampton to cities across the EU"><defs><linearGradient id="tr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff4a1c"/><stop offset="1" stop-color="#38d0ff"/></linearGradient></defs><path class="land" id="land"/><path class="arc x" d="M288.0 224.7Q331.8 281.4 375.6 404.3"/><path class="arc x" d="M519.6 211.0Q407.1 249.7 294.7 395.9"/><path class="arc x" d="M390.5 179.3Q263.1 303.6 135.8 544.4"/><path class="arc x" d="M675.0 147.6Q564.5 124.7 454.0 208.0"/><path class="arc" style="--d:-0.0s" d="M178.6 253.0Q233.3 194.8 288.0 224.7"/><path class="arc" style="--d:-0.3s" d="M178.6 253.0Q213.5 246.0 248.4 309.7"/><path class="arc" style="--d:-0.6s" d="M178.6 253.0Q157.2 369.3 135.8 544.4"/><path class="arc" style="--d:-0.9s" d="M178.6 253.0Q277.1 265.3 375.6 404.3"/><path class="arc" style="--d:-1.2s" d="M178.6 253.0Q316.3 149.9 454.0 208.0"/><path class="arc" style="--d:-1.5s" d="M178.6 253.0Q349.1 137.0 519.6 211.0"/><path class="arc" style="--d:-1.8s" d="M178.6 253.0Q387.1 122.8 595.5 216.0"/><path class="arc" style="--d:-2.1s" d="M178.6 253.0Q426.8 71.1 675.0 147.6"/><path class="arc" style="--d:-2.4s" d="M178.6 253.0Q434.4 210.4 690.2 432.9"/><path class="arc" style="--d:-2.7s" d="M178.6 253.0Q350.8 195.5 523.0 329.5"/><path class="arc" style="--d:-3.0s" d="M178.6 253.0Q284.6 149.5 390.5 179.3"/><path class="arc" style="--d:-3.3s" d="M178.6 253.0Q236.6 278.9 294.7 395.9"/><circle class="nd" cx="288.0" cy="224.7" r="4.5"/><circle class="nd" cx="248.4" cy="309.7" r="4.5"/><circle class="nd" cx="135.8" cy="544.4" r="4.5"/><circle class="nd" cx="375.6" cy="404.3" r="4.5"/><circle class="nd" cx="454.0" cy="208.0" r="4.5"/><circle class="nd" cx="519.6" cy="211.0" r="4.5"/><circle class="nd" cx="595.5" cy="216.0" r="4.5"/><circle class="nd" cx="675.0" cy="147.6" r="4.5"/><circle class="nd" cx="690.2" cy="432.9" r="4.5"/><circle class="nd" cx="523.0" cy="329.5" r="4.5"/><circle class="nd" cx="294.7" cy="395.9" r="4.5"/><circle class="nd" cx="390.5" cy="179.3" r="4.5"/><circle class="hub2" cx="178.6" cy="253.0" r="18"/><circle class="hub" cx="178.6" cy="253.0" r="7"/><g class="lb"><text x="164.6" y="241.0" text-anchor="end">Southampton</text><text x="296.0" y="216.7" text-anchor="start">Rotterdam</text><text x="238.4" y="313.7" text-anchor="end">Paris</text><text x="143.8" y="548.4" text-anchor="start">Madrid</text><text x="383.6" y="420.3" text-anchor="start">Milan</text><text x="462.0" y="200.0" text-anchor="start">Berlin</text><text x="603.5" y="208.0" text-anchor="start">Warsaw</text><text x="683.0" y="139.6" text-anchor="start">Vilnius</text><text x="698.2" y="448.9" text-anchor="start">Bucharest</text></g></svg></div>
+ <div class="in">
+  <div>
+   <h1 data-i="h1">Your freight, moved across the UK and Europe</h1>
+   <p class="lead" data-i="lead">Stellar Transport is a road freight company based in Southampton. We move your goods with a network of trusted, vetted partner carriers across Europe – and stay your single point of contact from loading to delivery.</p>
+   <div class="cta">
+    <a class="btn p" href="#quote" data-i="cta1">Request a quote</a>
+    <a class="btn s" href="https://wa.me/447412454218" data-i="cta2">WhatsApp us</a>
+   </div>
+   <div class="tags"><span>FTL · LTL</span><span data-i="tg1">Curtainsider · Double deck · Reefer · Container</span><span>UK · EU · Cross-trade</span><span>EN · PL · DE · FR</span></div>
+  </div>
+  <form class="qc" id="hq">
+   <h3 data-i="hq_h">Get a price in minutes</h3>
+   <div class="r">
+    <label for="h-from"><span data-i="q1">Loading place</span><input id="h-from" required placeholder="Poznań, PL"></label>
+    <label for="h-to"><span data-i="q2">Delivery place</span><input id="h-to" required placeholder="Southampton, UK"></label>
+   </div>
+   <div class="seg" role="group" aria-label="Load">
+    <button type="button" id="h-ftl" aria-pressed="true" data-v="FTL">FTL</button>
+    <button type="button" id="h-ltl" aria-pressed="false" data-v="LTL">LTL</button>
+    <button type="button" id="h-ref" aria-pressed="false" data-v="REF" data-i="hq_r">Reefer</button>
+   </div>
+   <button class="btn p" type="submit" data-i="hq_b">Continue</button>
+   <small data-i="hq_s">Written quote by email or WhatsApp, usually the same working day.</small>
+  </form>
+ </div>
+</header>
+
+<style>
+.strip{background:linear-gradient(90deg,#2f6bff,#1747c9);color:#fff;padding-block:clamp(26px,3.4vw,44px)}
+.strip .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.strip b{display:block;font:800 clamp(34px,4vw,54px)/1 "Inter Tight",sans-serif}
+.strip span{font-size:16px;opacity:.92}
+@media(max-width:640px){.strip .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band strip">
+ <div class="in">
+  <div><b>FTL · LTL</b><span data-i="f1">full and part loads</span></div>
+  <div><b>UK · EU</b><span data-i="f2">domestic, international, cross-trade</span></div>
+  <div><b>EN · PL · DE · FR</b><span data-i="f3">written contact in your language</span></div>
+ </div>
+</section>
+
+<style>
+.svc .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:24px}
+.intro{color:var(--mut);font-size:19px;margin:0;max-width:36em}
+.rows{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.3fr);gap:24px;align-items:start;padding:28px 0;border-bottom:1px solid var(--line)}
+.row svg{width:56px;height:56px;padding:6px;border-radius:14px;background:var(--soft)}
+.row h3{margin:6px 0 0}
+.row p{margin:4px 0 0;color:var(--mut)}
+@media(max-width:760px){.svc .head{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:56px minmax(0,1fr)}.row p{grid-column:2}}
+</style>
+<section class="band svc" id="services">
+ <div class="in">
+  <div class="head">
+   <h2 data-i="s_h">What we move</h2>
+   <p class="intro" data-i="s_p">General cargo on pallets and full trailers, planned or urgent. We take full responsibility for every shipment, so you deal with one company and one set of terms.</p>
+  </div>
+  <div class="rows">
+   <div class="row"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="4" y="16" width="34" height="22" fill="var(--ink)"/><path d="M38 22h8l6 8v8H38z" fill="var(--acc)"/><circle cx="14" cy="41" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/><circle cx="44" cy="41" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/></svg><h3 data-i="s1t">Full loads (FTL)</h3><p data-i="s1p">A whole trailer for your goods – up to 24 tonnes or 33 pallets, or 52 on a UK double deck, direct from loading to delivery.</p></div>
+   <div class="row"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="28" width="20" height="18" fill="var(--ink)"/><rect x="30" y="28" width="20" height="18" fill="var(--acc)"/><rect x="18" y="8" width="20" height="18" fill="var(--ink)"/></svg><h3 data-i="s2t">Part loads (LTL)</h3><p data-i="s2p">From a few pallets upwards. You pay for the space you use, shared with other cargo on the same route.</p></div>
+   <div class="row"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="12" cy="42" r="6" fill="var(--ink)"/><circle cx="44" cy="14" r="6" fill="var(--acc)"/><path d="M12 34C12 18 44 34 44 22" stroke="var(--ink)" stroke-width="3" fill="none" stroke-dasharray="4 5"/></svg><h3 data-i="s3t">Cross-trade in the EU</h3><p data-i="s3p">Transport between EU countries that never touches the UK, for example Germany to France or Poland to Italy.</p></div>
+   <div class="row"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="8" y="10" width="40" height="36" rx="3" fill="none" stroke="var(--ink)" stroke-width="3"/><path d="M16 28l8 8 16-16" stroke="var(--acc)" stroke-width="5" fill="none"/></svg><h3 data-i="s4t">UK and customs</h3><p data-i="s4p">UK domestic moves and UK–EU loads. Import and export customs clearance is arranged through partner customs agents.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.fleet{padding-top:0}
+.fleet .g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:20px}
+.fleet .t{background:var(--bg);padding:22px 18px}
+.fleet svg{width:100%;max-width:150px;height:auto;display:block;margin-bottom:12px}
+.fleet b{display:block;font:800 22px/1.1 "Inter Tight",sans-serif}
+.fleet span{color:var(--mut);font-size:15px}
+@media(max-width:700px){.fleet .g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band fleet" id="fleet">
+ <div class="in">
+  <h3 data-i="e_h">Any trailer your cargo needs</h3>
+  <p class="intro" data-i="e_p">Through our partner network we find the right equipment for every load.</p>
+  <div class="g">
+   <div class="t"><svg viewBox="0 0 150 60" aria-hidden="true"><rect x="4" y="8" width="112" height="34" fill="var(--ink)"/><g stroke="var(--bg)" stroke-width="1.5" opacity=".5"><path d="M20 8v34M36 8v34M52 8v34M68 8v34M84 8v34M100 8v34"/></g><path d="M118 18h16l10 12v12h-26z" fill="var(--acc)"/><circle cx="24" cy="48" r="6" fill="var(--ink)"/><circle cx="40" cy="48" r="6" fill="var(--ink)"/><circle cx="130" cy="48" r="6" fill="var(--ink)"/></svg><b data-i="e1">Curtainsider</b><span data-i="e1d">33 pallets, side loading</span></div>
+   <div class="t"><svg viewBox="0 0 150 60" aria-hidden="true"><rect x="4" y="2" width="112" height="40" fill="var(--ink)"/><path d="M4 22h112" stroke="var(--bg)" stroke-width="2"/><path d="M118 18h16l10 12v12h-26z" fill="var(--acc)"/><circle cx="24" cy="48" r="6" fill="var(--ink)"/><circle cx="40" cy="48" r="6" fill="var(--ink)"/><circle cx="130" cy="48" r="6" fill="var(--ink)"/></svg><b data-i="e2">Double deck</b><span data-i="e2d">up to 52 pallets (UK)</span></div>
+   <div class="t"><svg viewBox="0 0 150 60" aria-hidden="true"><rect x="4" y="8" width="112" height="34" rx="2" fill="var(--ink)"/><rect x="8" y="12" width="16" height="12" fill="var(--acc)"/><path d="M60 16v18M52 21l16 8M68 21l-16 8" stroke="var(--bg)" stroke-width="2.5"/><path d="M118 18h16l10 12v12h-26z" fill="var(--acc)"/><circle cx="24" cy="48" r="6" fill="var(--ink)"/><circle cx="40" cy="48" r="6" fill="var(--ink)"/><circle cx="130" cy="48" r="6" fill="var(--ink)"/></svg><b data-i="e3">Reefer</b><span data-i="e3d">temperature controlled</span></div>
+   <div class="t"><svg viewBox="0 0 150 60" aria-hidden="true"><rect x="4" y="8" width="112" height="34" rx="2" fill="var(--ink)"/><path d="M10 14h100" stroke="var(--bg)" stroke-width="2"/><g stroke="var(--bg)" stroke-width="2" fill="none"><path d="M24 14v8a4 4 0 0 0 4 4M48 14v8a4 4 0 0 0 4 4M72 14v8a4 4 0 0 0 4 4M96 14v8a4 4 0 0 0 4 4"/></g><rect x="8" y="30" width="12" height="8" fill="var(--acc)"/><path d="M118 18h16l10 12v12h-26z" fill="var(--acc)"/><circle cx="24" cy="48" r="6" fill="var(--ink)"/><circle cx="40" cy="48" r="6" fill="var(--ink)"/><circle cx="130" cy="48" r="6" fill="var(--ink)"/></svg><b data-i="e7">Hanging meat reefer</b><span data-i="e7d">meat rails, carcasses on hooks</span></div>
+   <div class="t"><svg viewBox="0 0 150 60" aria-hidden="true"><path d="M8 36L20 8h92l6 28z" fill="var(--ink)"/><path d="M28 14h76" stroke="var(--bg)" stroke-width="2" opacity=".5"/><rect x="4" y="36" width="112" height="6" fill="var(--ink)"/><path d="M118 18h16l10 12v12h-26z" fill="var(--acc)"/><circle cx="24" cy="48" r="6" fill="var(--ink)"/><circle cx="40" cy="48" r="6" fill="var(--ink)"/><circle cx="130" cy="48" r="6" fill="var(--ink)"/></svg><b data-i="e8">Tipper</b><span data-i="e8d">aggregates, bulk, grain</span></div>
+   <div class="t"><svg viewBox="0 0 150 60" aria-hidden="true"><rect x="8" y="8" width="104" height="30" fill="var(--ink)"/><g stroke="var(--bg)" stroke-width="1.5" opacity=".5"><path d="M18 12v22M26 12v22M34 12v22M42 12v22M50 12v22M58 12v22M66 12v22M74 12v22M82 12v22M90 12v22M98 12v22"/></g><rect x="4" y="38" width="112" height="4" fill="var(--ink)"/><path d="M118 18h16l10 12v12h-26z" fill="var(--acc)"/><circle cx="24" cy="48" r="6" fill="var(--ink)"/><circle cx="40" cy="48" r="6" fill="var(--ink)"/><circle cx="130" cy="48" r="6" fill="var(--ink)"/></svg><b data-i="e4">Container</b><span data-i="e4d">20′ / 40′ / 45′, port moves</span></div>
+   <div class="t"><svg viewBox="0 0 150 60" aria-hidden="true"><rect x="4" y="36" width="112" height="6" fill="var(--ink)"/><rect x="20" y="18" width="40" height="18" fill="var(--acc)"/><rect x="66" y="24" width="30" height="12" fill="var(--ink)"/><path d="M118 18h16l10 12v12h-26z" fill="var(--acc)"/><circle cx="24" cy="48" r="6" fill="var(--ink)"/><circle cx="40" cy="48" r="6" fill="var(--ink)"/><circle cx="130" cy="48" r="6" fill="var(--ink)"/></svg><b data-i="e5">Flatbed</b><span data-i="e5d">steel, machinery, oversize</span></div>
+   <div class="t"><svg viewBox="0 0 150 60" aria-hidden="true"><rect x="40" y="14" width="74" height="28" fill="var(--ink)"/><path d="M114 18h20l10 12v12h-30z" fill="var(--acc)"/><circle cx="60" cy="48" r="6" fill="var(--ink)"/><circle cx="126" cy="48" r="6" fill="var(--ink)"/></svg><b data-i="e6">Rigid and van</b><span data-i="e6d">small and urgent loads</span></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.routes{background:var(--soft)}
+.lane i{background:linear-gradient(90deg,#2f6bff,#38d0ff)!important}
+.routes .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.routes p{color:var(--mut);margin:0 0 26px}
+.lanes{display:grid;gap:16px}
+.lane span{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}
+.lane i{display:block;height:10px;background:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:9px 15px;border:1.5px solid var(--ink);font-weight:600;font-size:15px}
+.chips span.k{background:var(--ink);color:var(--bg)}
+@media(max-width:820px){.routes .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band routes" id="routes">
+ <div class="in">
+  <div>
+   <h2 data-i="r_h">Routes across Europe</h2>
+   <p data-i="r_p">We work with carriers from the UK, Poland, Lithuania, Romania, Slovakia, the Czech Republic and Spain. Main directions:</p>
+   <div class="lanes">
+    <div class="lane"><span>UK ⇄ PL</span><i style="width:100%"></i></div>
+    <div class="lane"><span>UK ⇄ DE · NL · BE</span><i style="width:86%"></i></div>
+    <div class="lane"><span>UK ⇄ FR · ES · IT</span><i style="width:72%"></i></div>
+    <div class="lane"><span data-i="r_l4">EU ⇄ EU</span><i style="width:66%"></i></div>
+    <div class="lane"><span data-i="r_l5">UK domestic</span><i style="width:58%"></i></div>
+   </div>
+  </div>
+  <div>
+   <h3 data-i="r_h2">Countries we serve</h3>
+   <div class="chips">
+    <span class="k">United Kingdom</span><span>Poland</span><span>Germany</span><span>Netherlands</span><span>Belgium</span><span>France</span><span>Spain</span><span>Italy</span><span>Lithuania</span><span>Romania</span><span>Slovakia</span><span>Czechia</span><span>Austria</span><span>Hungary</span><span data-i="r_more">and more on request</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.how .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:36px}
+.how .step{border-top:4px solid var(--ink);padding-top:18px}
+.how .step:first-child{border-color:var(--acc)}
+.how .n{background:linear-gradient(90deg,#2f6bff,#38d0ff);-webkit-background-clip:text;background-clip:text;color:transparent!important;font:800 64px/1 "Inter Tight",sans-serif;color:var(--acc)}
+.how .step p{margin:0;color:var(--mut)}
+.checks{margin-top:64px;border-radius:16px;background:linear-gradient(135deg,#06142b,#0e3470);color:#fff;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px}
+.checks p{color:#b8bbc2;margin:0}
+.checks ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.checks li{padding-inline-start:34px;position:relative;font-weight:500}
+.checks li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--cy)}
+.checks li::after{content:"";position:absolute;left:7px;top:6px;width:5px;height:10px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+@media(max-width:960px){.how .steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.how .steps{grid-template-columns:minmax(0,1fr)}.checks{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band how" id="how">
+ <div class="in">
+  <h2 data-i="h_h">How we work</h2>
+  <div class="steps">
+   <div class="step"><div class="n">1</div><h3 data-i="h1t">You send the details</h3><p data-i="h1p">Loading and delivery place, dates, number of pallets or full load, weight and type of goods.</p></div>
+   <div class="step"><div class="n">2</div><h3 data-i="h2t">You get a written price</h3><p data-i="h2p">A clear all-in quotation by email, with the terms attached. No obligation.</p></div>
+   <div class="step"><div class="n">3</div><h3 data-i="h3t">We assign a vetted carrier</h3><p data-i="h3p">A trusted partner from our network, licensed and insured, confirmed on a written transport order under CMR.</p></div>
+   <div class="step"><div class="n">4</div><h3 data-i="h4t">Delivered and documented</h3><p data-i="h4p">Status updates in writing and the signed CMR after delivery, then one simple invoice.</p></div>
+  </div>
+  <div class="checks">
+   <div><h3 data-i="c_h">Every partner carrier is vetted</h3><p data-i="c_p">Before a carrier moves your goods, we check the basics in public registers and on paper.</p></div>
+   <ul>
+    <li data-i="c1">Valid operator or Community licence</li>
+    <li data-i="c2">Active VAT number (VIES) and company status</li>
+    <li data-i="c3">Carrier's liability insurance (CMR) in force</li>
+    <li data-i="c4">No subcontracting without our written consent</li>
+    <li data-i="c5">Company history and sanctions screening</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<style>
+.quote{background:linear-gradient(135deg,#06142b,#0e3470);color:#fff}
+.quote .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px}
+.quote .intro{color:#b9c6dc}
+.contact{display:grid;gap:18px;margin-top:28px}
+.contact a{font-weight:600;font-size:20px;text-decoration:none;border-bottom:2px solid #ffffff70}
+.contact small{display:block;color:#9fb3d1;font-size:14px}
+#qf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;background:var(--bg);color:var(--ink);padding:clamp(20px,3vw,32px);border-radius:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+label.w{grid-column:1/-1}
+input,select,textarea{font:16px "Inter",sans-serif;padding:12px;border-radius:3px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+.out{grid-column:1/-1;display:none;background:var(--soft);padding:16px}
+.out pre{white-space:pre-wrap;margin:0 0 12px;font:15px/1.5 "Inter",sans-serif}
+@media(max-width:860px){.quote .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){#qf{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band quote" id="quote">
+ <div class="in">
+  <div>
+   <h2 data-i="q_h">Get a quote</h2>
+   <p class="intro" data-i="q_p">Fill in the form and send it by email or WhatsApp. We reply in writing, usually the same working day.</p>
+   <div class="contact">
+    <div><small data-i="q_e">Email</small><a href="mailto:pawel@stellartransport.co.uk">pawel@stellartransport.co.uk</a></div>
+    <div><small>WhatsApp</small><a href="https://wa.me/447412454218">+44 7412 454218</a></div>
+    <div><small data-i="q_l">Service languages</small><b>English · Polski · Deutsch · Français</b></div>
+    <div><small data-i="q_t">Phone and WhatsApp</small><b>English · Polski</b></div>
+   </div>
+  </div>
+  <form id="qf">
+   <label for="q-from"><span data-i="q1">Loading place</span><input id="q-from" required placeholder="Poznań, PL"></label>
+   <label for="q-to"><span data-i="q2">Delivery place</span><input id="q-to" required placeholder="Southampton, UK"></label>
+   <label for="q-date"><span data-i="q3">Loading date</span><input id="q-date" type="date"></label>
+   <label for="q-type"><span data-i="q4">Load</span><select id="q-type"><option value="FTL" data-i="o1">Full load (FTL)</option><option value="LTL" data-i="o2">Part load (pallets)</option></select></label>
+   <label for="q-pal"><span data-i="q5">Pallets</span><input id="q-pal" inputmode="numeric" placeholder="10"></label>
+   <label for="q-kg"><span data-i="q6">Weight (kg)</span><input id="q-kg" inputmode="numeric" placeholder="6000"></label>
+   <label class="w" for="q-goods"><span data-i="q7">Goods and notes (ADR, tail lift, temperature…)</span><textarea id="q-goods"></textarea></label>
+   <label class="w" for="q-co"><span data-i="q8">Your company and email</span><input id="q-co" required></label>
+   <div class="cta" style="grid-column:1/-1"><button class="btn p" type="submit" data-i="q9">Prepare my request</button></div>
+   <div class="out" id="out">
+    <pre id="txt"></pre>
+    <div class="cta">
+     <a class="btn p" id="m" href="#" data-i="q10">Send by email</a>
+     <a class="btn s" id="w" href="#" data-i="q11">Send on WhatsApp</a>
+     <button class="btn s" type="button" id="cp" data-i="q12">Copy text</button>
+    </div>
+   </div>
+  </form>
+ </div>
+</section>
+
+<style>
+footer{background:var(--blk);color:#a3a6ad}
+footer .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px}
+footer b{color:#fff;display:block;margin-bottom:8px}
+footer p{margin:0;font-size:15px}
+footer .c{grid-column:1/-1;border-top:1px solid #ffffff1c;padding-top:18px;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+<footer class="band">
+ <div class="in">
+  <div><b>Stellar Transport Ltd</b><p>5 Arrow Close<br>Southampton SO19 9TR<br>United Kingdom</p></div>
+  <div><b data-i="ft1">Company details</b><p><span data-i="ft2">Registered in England and Wales</span>, no. 15809530<br>VAT GB 470 3644 96<br>EORI GB470364496000</p></div>
+  <div><b data-i="ft3">Contact</b><p>pawel@stellartransport.co.uk<br>WhatsApp +44 7412 454218</p></div>
+  <div><b data-i="ft4">Terms</b><p data-i="ft5">All services are provided under our Terms of Business, sent with every quotation.</p></div>
+  <div class="c"><span>© <span id="yr">2026</span> Stellar Transport Ltd</span><span>stellartransport.co.uk</span></div>
+ </div>
+</footer>
+
+<script>
+{
+const MB="AAAAAA/////iDAAPAAAAAAP////gAAD/AAAAAAf/f/+AAf//AAAAAAf9P/9AA///AAAgAAf8P/+AF///AAPAAAP4P/4AO///AGeAAADgL/4AIP//AA8AAAAAH/4QAf//AI94AAAAD/wgIf//AB/4AAABj/wgef//AA/wAAAPB/wAf///AB/wAAAPB/wA////ABfgAAAfh/gA////AAdAAAAfj9AA////AAvwAAAeK4AA////AA34AAAdM4AA////AaP8AAAPkAAA////A/e8AAAOEAAD////Afh+AAAGAAHD////E/h/AAAPxwf/////P+AfgAAHvz//////P+A+AAAv////////H+A/wAN/////////H/H/wAf/////////D+D/+BP/////////H+D/+Bf/////////P6H/+B//////////PAf/8D//////////PAH/4D//////////AAA/8P//////////AAH/4///////////AAHSB///////////AAOAB///////////AAwAD///////////AAAAP///////////AAAEf///////////AAAH////////////AAAD////////////AAH/////////////AAD/////////////AAH/////////////AAB/////////////AAAf////////////AAAP////////////AAAP////////////AAAH///////////8AAAD///////////4AAAB///////////4AAAB/////P/////gAAAD////+f/////gAAAD////+L/////gAAAB////8D/////AAAAD///3+B////+AAAAD///h+B////+AAAAD///A/A////+AA/gD//+A/gP///+AB////wcAfwH///4AB////wAAfwL///4AB////wAEPwA///4AB////wAMH4Af//4AB////wAMD8AP//8AB////wAEB/gH//8AB////AAEB/gP//+AA///8AAUAP4P///9A///4AAeAH8P/hw/B///wAAOAD+P/Ah/B///wAAOADxH4A//B///gCAOAAxH8F//B///A4AOAA4D8B//D///AAAOAAYD8B//D///iAAIAAYA8Af/D///gAAAAAQA9Af/B///AAAAAAwA/gf/B///AAAABjgAZwf/B//+AAAAB+AB+oP/B//8AAAAA+AAeAP/B//4AAAHAeAAcAH/AB/4ACFfQGAAcAD/AB4AAf//gAAAAAE4ABgAP///AAAAAAEwAAAAf///gAAAAAAAAAgB////gAAAAAAAABwD////wAAAAoAAAB/3////wAAAAPAA",NC=96,NR=84,DX=8.3413;
+{const s=atob(MB);let d="";for(let i=0;i<NC*NR;i++){if(s.charCodeAt(i>>3)>>(7-(i&7))&1){d+="M"+((i%NC)*DX).toFixed(1)+" "+(Math.floor(i/NC)*DX).toFixed(1)+"h.01"}}document.getElementById('land').setAttribute('d',d)}
+
+const T={
+de:{nav1:"Leistungen",nav2:"Strecken",nav3:"Ablauf",nav4:"Angebot",h1:"Ihre Fracht – sicher durch Großbritannien und Europa",lead:"Stellar Transport ist ein Straßentransportunternehmen mit Sitz in Southampton. Wir befördern Ihre Ware mit einem Netzwerk geprüfter, zuverlässiger Partner-Frachtführer in ganz Europa – und bleiben Ihr einziger Ansprechpartner von der Beladung bis zur Zustellung.",cta1:"Angebot anfordern",cta2:"WhatsApp schreiben",f1:"Komplett- und Teilladungen",f2:"national, international, Cross-Trade",f3:"schriftlicher Kontakt in Ihrer Sprache",s_h:"Was wir transportieren",s_p:"Stückgut auf Paletten und Komplettladungen, geplant oder eilig. Wir übernehmen die volle Verantwortung für jede Sendung – Sie haben einen Vertragspartner und einheitliche Bedingungen.",s1t:"Komplettladungen (FTL)",s1p:"Ein ganzer Planen- oder Kofferauflieger für Ihre Ware, bis 24 Tonnen oder 33 Paletten, direkt von der Beladung zur Entladung.",s2t:"Teilladungen (LTL)",s2p:"Ab wenigen Paletten. Sie zahlen nur den genutzten Laderaum, kombiniert mit anderer Fracht auf derselben Strecke.",s3t:"Cross-Trade in der EU",s3p:"Transporte zwischen EU-Ländern ohne Großbritannien, zum Beispiel Deutschland–Frankreich oder Polen–Italien.",s4t:"Großbritannien und Zoll",s4p:"Inlandstransporte in Großbritannien und Ladungen UK–EU. Die Import- und Exportverzollung organisieren wir über Partner-Zollagenturen.",r_h:"Strecken in ganz Europa",r_p:"Wir arbeiten mit Frachtführern aus Großbritannien, Polen, Litauen, Rumänien, der Slowakei, Tschechien und Spanien. Hauptrichtungen:",r_l4:"EU ⇄ EU",r_l5:"UK national",r_h2:"Länder",r_more:"und weitere auf Anfrage",h_h:"So arbeiten wir",h1t:"Sie senden die Daten",h1p:"Lade- und Entladeort, Termine, Anzahl der Paletten oder Komplettladung, Gewicht und Warenart.",h2t:"Sie erhalten einen schriftlichen Preis",h2p:"Ein klares Pauschalangebot per E-Mail mit unseren Bedingungen. Unverbindlich.",h3t:"Wir setzen einen geprüften Partner ein",h3p:"Ein zuverlässiger Partner aus unserem Netzwerk, lizenziert und versichert, bestätigt per schriftlichem Transportauftrag nach CMR.",h4t:"Zugestellt und dokumentiert",h4p:"Statusmeldungen schriftlich und der unterschriebene CMR-Frachtbrief nach Zustellung, dann eine einfache Rechnung.",c_h:"Jeder Partner-Frachtführer wird geprüft",c_p:"Bevor ein Frachtführer Ihre Ware bewegt, prüfen wir die Grundlagen in öffentlichen Registern und anhand von Dokumenten.",c1:"Gültige Lizenz bzw. Gemeinschaftslizenz",c2:"Aktive USt-IdNr. (VIES) und Firmenstatus",c3:"Gültige Frachtführerhaftpflicht (CMR)",c4:"Keine Weitervergabe ohne unsere schriftliche Zustimmung",c5:"Firmenhistorie und Sanktionslisten-Prüfung",q_h:"Angebot anfordern",q_p:"Füllen Sie das Formular aus und senden Sie es per E-Mail oder WhatsApp. Wir antworten schriftlich, meist am selben Werktag.",q_e:"E-Mail",q_l:"Unsere Sprachen",q1:"Ladeort",q2:"Entladeort",q3:"Ladedatum",q4:"Ladung",q5:"Paletten",q6:"Gewicht (kg)",q7:"Ware und Hinweise (ADR, Hebebühne, Temperatur…)",q8:"Ihre Firma und E-Mail",q9:"Anfrage vorbereiten",q10:"Per E-Mail senden",q11:"Per WhatsApp senden",q12:"Text kopieren",o1:"Komplettladung (FTL)",o2:"Teilladung (Paletten)",ft1:"Firmendaten",ft2:"Eingetragen in England und Wales",ft3:"Kontakt",ft4:"Bedingungen",ft5:"Alle Leistungen erfolgen nach unseren Geschäftsbedingungen, die jedem Angebot beiliegen."},
+pl:{nav1:"Usługi",nav2:"Trasy",nav3:"Jak działamy",nav4:"Wycena",h1:"Twój ładunek – przez Wielką Brytanię i całą Europę",lead:"Stellar Transport to firma transportowa z siedzibą w Southampton. Przewozimy Twój towar z siecią zaufanych, sprawdzonych przewoźników partnerskich w całej Europie – i jesteśmy Twoim jedynym kontaktem od załadunku do rozładunku.",cta1:"Poproś o wycenę",cta2:"Napisz na WhatsApp",f1:"całe auta i doładunki",f2:"krajowo, międzynarodowo, cross-trade",f3:"kontakt pisemny w Twoim języku",s_h:"Co przewozimy",s_p:"Ładunki ogólne na paletach i całe naczepy, planowe i pilne. Bierzemy pełną odpowiedzialność za każdą przesyłkę – masz jedną firmę i jedne warunki.",s1t:"Całe auta (FTL)",s1p:"Cała naczepa (firanka lub kontener) tylko na Twój towar, do 24 ton lub 33 palet, bezpośrednio z załadunku na rozładunek.",s2t:"Doładunki (LTL)",s2p:"Już od kilku palet. Płacisz tylko za zajęte miejsce, razem z innym ładunkiem na tej samej trasie.",s3t:"Cross-trade w UE",s3p:"Transport między krajami UE bez UK, np. Niemcy–Francja albo Polska–Włochy.",s4t:"UK i odprawy celne",s4p:"Przewozy krajowe w UK oraz ładunki UK–UE. Odprawy importowe i eksportowe organizujemy przez współpracujące agencje celne.",r_h:"Trasy w całej Europie",r_p:"Współpracujemy z przewoźnikami z UK, Polski, Litwy, Rumunii, Słowacji, Czech i Hiszpanii. Główne kierunki:",r_l4:"UE ⇄ UE",r_l5:"krajowe UK",r_h2:"Kraje",r_more:"i inne na życzenie",h_h:"Jak działamy",h1t:"Wysyłasz szczegóły",h1p:"Miejsce załadunku i rozładunku, terminy, liczba palet lub całe auto, waga i rodzaj towaru.",h2t:"Dostajesz cenę na piśmie",h2p:"Jasna oferta ryczałtowa mailem, z dołączonymi warunkami. Bez zobowiązań.",h3t:"Dobieramy sprawdzonego partnera",h3p:"Zaufany partner z naszej sieci, z licencją i ubezpieczeniem, potwierdzony pisemnym zleceniem transportowym na warunkach CMR.",h4t:"Dostarczone i udokumentowane",h4p:"Statusy na piśmie i podpisany CMR po rozładunku, potem jedna prosta faktura.",c_h:"Każdy przewoźnik partnerski jest sprawdzany",c_p:"Zanim przewoźnik zabierze Twój towar, sprawdzamy podstawy w publicznych rejestrach i w dokumentach.",c1:"Ważna licencja przewoźnika lub licencja wspólnotowa",c2:"Aktywny numer VAT (VIES) i status firmy",c3:"Ważne ubezpieczenie OCP przewoźnika (CMR)",c4:"Zakaz dalszego zlecania bez naszej pisemnej zgody",c5:"Historia firmy i sprawdzenie list sankcyjnych",q_h:"Poproś o wycenę",q_p:"Wypełnij formularz i wyślij mailem albo przez WhatsApp. Odpowiadamy na piśmie, zwykle tego samego dnia roboczego.",q_e:"E-mail",q_l:"Obsługa w językach",q1:"Miejsce załadunku",q2:"Miejsce rozładunku",q3:"Data załadunku",q4:"Ładunek",q5:"Palety",q6:"Waga (kg)",q7:"Towar i uwagi (ADR, winda, temperatura…)",q8:"Twoja firma i e-mail",q9:"Przygotuj zapytanie",q10:"Wyślij mailem",q11:"Wyślij na WhatsApp",q12:"Kopiuj tekst",o1:"Całe auto (FTL)",o2:"Doładunek (palety)",ft1:"Dane firmy",ft2:"Zarejestrowana w Anglii i Walii",ft3:"Kontakt",ft4:"Warunki",ft5:"Wszystkie usługi świadczymy na naszych Ogólnych Warunkach, dołączanych do każdej oferty."},
+fr:{nav1:"Services",nav2:"Itinéraires",nav3:"Méthode",nav4:"Devis",h1:"Votre fret, transporté au Royaume-Uni et dans toute l'Europe",lead:"Stellar Transport est une entreprise de transport routier basée à Southampton. Nous acheminons vos marchandises avec un réseau de transporteurs partenaires fiables et vérifiés dans toute l'Europe – et restons votre seul interlocuteur du chargement à la livraison.",cta1:"Demander un devis",cta2:"Nous écrire sur WhatsApp",f1:"lots complets et groupage",f2:"national, international, cross-trade",f3:"contact écrit dans votre langue",s_h:"Ce que nous transportons",s_p:"Marchandises générales sur palettes et semi-remorques complètes, planifiées ou urgentes. Nous assumons l'entière responsabilité de chaque envoi : un seul partenaire, un seul jeu de conditions.",s1t:"Lots complets (FTL)",s1p:"Une semi-remorque bâchée ou fourgon entière pour vos marchandises, jusqu'à 24 tonnes ou 33 palettes, en direct du chargement à la livraison.",s2t:"Groupage (LTL)",s2p:"Dès quelques palettes. Vous ne payez que l'espace utilisé, partagé avec d'autres marchandises sur le même trajet.",s3t:"Cross-trade dans l'UE",s3p:"Transport entre pays de l'UE sans passer par le Royaume-Uni, par exemple Allemagne–France ou Pologne–Italie.",s4t:"Royaume-Uni et douane",s4p:"Transports nationaux au Royaume-Uni et chargements UK–UE. Le dédouanement import et export est organisé par des agents en douane partenaires.",r_h:"Itinéraires dans toute l'Europe",r_p:"Nous travaillons avec des transporteurs du Royaume-Uni, de Pologne, de Lituanie, de Roumanie, de Slovaquie, de Tchéquie et d'Espagne. Directions principales :",r_l4:"UE ⇄ UE",r_l5:"national UK",r_h2:"Pays desservis",r_more:"et d'autres sur demande",h_h:"Notre méthode",h1t:"Vous envoyez les détails",h1p:"Lieux de chargement et de livraison, dates, nombre de palettes ou lot complet, poids et type de marchandise.",h2t:"Vous recevez un prix écrit",h2p:"Un devis clair et forfaitaire par e-mail, avec nos conditions jointes. Sans engagement.",h3t:"Nous affectons un partenaire vérifié",h3p:"Un partenaire fiable de notre réseau, licencié et assuré, confirmé par un ordre de transport écrit sous convention CMR.",h4t:"Livré et documenté",h4p:"Suivi par écrit et CMR signée après livraison, puis une seule facture simple.",c_h:"Chaque transporteur partenaire est vérifié",c_p:"Avant qu'un transporteur ne prenne vos marchandises, nous vérifions l'essentiel dans les registres publics et sur pièces.",c1:"Licence d'exploitation ou licence communautaire valide",c2:"Numéro de TVA actif (VIES) et statut de l'entreprise",c3:"Assurance responsabilité du transporteur (CMR) en cours",c4:"Aucune sous-traitance sans notre accord écrit",c5:"Historique de l'entreprise et contrôle des listes de sanctions",q_h:"Demander un devis",q_p:"Remplissez le formulaire et envoyez-le par e-mail ou WhatsApp. Nous répondons par écrit, en général le jour ouvré même.",q_e:"E-mail",q_l:"Langues de service",q1:"Lieu de chargement",q2:"Lieu de livraison",q3:"Date de chargement",q4:"Chargement",q5:"Palettes",q6:"Poids (kg)",q7:"Marchandise et remarques (ADR, hayon, température…)",q8:"Votre société et e-mail",q9:"Préparer ma demande",q10:"Envoyer par e-mail",q11:"Envoyer sur WhatsApp",q12:"Copier le texte",o1:"Lot complet (FTL)",o2:"Groupage (palettes)",ft1:"Informations société",ft2:"Immatriculée en Angleterre et au pays de Galles",ft3:"Contact",ft4:"Conditions",ft5:"Tous nos services sont soumis à nos conditions générales, jointes à chaque devis."}
+};
+Object.assign(T.de,{q_t:"Telefon und WhatsApp",e7:"Fleischhängekühler",e7d:"Fleischschienen, Hälften am Haken",e8:"Kipper",e8d:"Schüttgut, Zuschlagstoffe, Getreide",hq_h:"Preis in wenigen Minuten",hq_r:"Kühlung",hq_b:"Weiter",hq_s:"Schriftliches Angebot per E-Mail oder WhatsApp, meist am selben Werktag.",tg1:"Plane · Doppelstock · Kühlung · Container",nav5:"Auflieger",e_h:"Jeder Auflieger, den Ihre Ladung braucht",e_p:"Über unser Partnernetzwerk finden wir das passende Equipment für jede Ladung.",e1:"Planenauflieger",e1d:"33 Paletten, Seitenbeladung",e2:"Doppelstock",e2d:"bis 52 Paletten (UK)",e3:"Kühlauflieger",e3d:"temperaturgeführt",e4:"Container",e4d:"20′ / 40′ / 45′, Hafentransporte",e5:"Pritsche / Flatbed",e5d:"Stahl, Maschinen, Übermaß",e6:"Solo-LKW und Transporter",e6d:"kleine und eilige Ladungen",s1p:"Ein ganzer Auflieger für Ihre Ware – bis 24 Tonnen oder 33 Paletten, im UK-Doppelstock bis 52, direkt von der Beladung zur Entladung."});
+Object.assign(T.pl,{q_t:"Telefon i WhatsApp",e7:"Chłodnia z hakami",e7d:"półtusze na hakach, szyny do mięsa",e8:"Wywrotka",e8d:"kruszywa, materiały sypkie, zboże",hq_h:"Wycena w kilka minut",hq_r:"Chłodnia",hq_b:"Dalej",hq_s:"Oferta na piśmie mailem lub przez WhatsApp, zwykle tego samego dnia roboczego.",tg1:"Firanka · Double deck · Chłodnia · Kontener",nav5:"Naczepy",e_h:"Każda naczepa, jakiej potrzebuje Twój ładunek",e_p:"Dzięki sieci partnerów dobieramy właściwy sprzęt do każdego ładunku.",e1:"Firanka",e1d:"33 palety, załadunek z boku",e2:"Double deck",e2d:"do 52 palet (UK)",e3:"Chłodnia",e3d:"kontrolowana temperatura",e4:"Kontener",e4d:"20′ / 40′ / 45′, przewozy portowe",e5:"Platforma / flatbed",e5d:"stal, maszyny, ponadgabaryty",e6:"Solówka i bus",e6d:"małe i pilne ładunki",s1p:"Cała naczepa tylko na Twój towar – do 24 ton lub 33 palet, a w UK double deck do 52, bezpośrednio z załadunku na rozładunek."});
+Object.assign(T.fr,{q_t:"Téléphone et WhatsApp",e7:"Frigo viande pendue",e7d:"rails à viande, carcasses sur crochets",e8:"Benne",e8d:"granulats, vrac, céréales",hq_h:"Un prix en quelques minutes",hq_r:"Frigo",hq_b:"Continuer",hq_s:"Devis écrit par e-mail ou WhatsApp, en général le jour ouvré même.",tg1:"Tautliner · Double plancher · Frigo · Conteneur",nav5:"Remorques",e_h:"La remorque qu'il faut pour chaque chargement",e_p:"Grâce à notre réseau de partenaires, nous trouvons l'équipement adapté à chaque envoi.",e1:"Tautliner",e1d:"33 palettes, chargement latéral",e2:"Double plancher",e2d:"jusqu'à 52 palettes (UK)",e3:"Frigorifique",e3d:"température dirigée",e4:"Conteneur",e4d:"20′ / 40′ / 45′, transports portuaires",e5:"Plateau",e5d:"acier, machines, hors gabarit",e6:"Porteur et utilitaire",e6d:"petits envois et urgences",s1p:"Une semi-remorque entière pour vos marchandises – jusqu'à 24 tonnes ou 33 palettes, 52 en double plancher au Royaume-Uni, en direct du chargement à la livraison."});
+const EN={};
+document.querySelectorAll('[data-i]').forEach(e=>EN[e.dataset.i]=e.textContent);
+T.en=EN;
+const L={en:["Loading","Delivery","Date","Load","Pallets","Weight","Goods/notes","Company/email","Quote request"],de:["Beladung","Entladung","Datum","Ladung","Paletten","Gewicht","Ware/Hinweise","Firma/E-Mail","Angebotsanfrage"],pl:["Załadunek","Rozładunek","Data","Ładunek","Palety","Waga","Towar/uwagi","Firma/e-mail","Zapytanie o wycenę"],fr:["Chargement","Livraison","Date","Chargement","Palettes","Poids","Marchandise/remarques","Société/e-mail","Demande de devis"]};
+let cur="en";
+const set=l=>{cur=T[l]?l:"en";document.documentElement.lang=cur;document.querySelectorAll('[data-i]').forEach(e=>{const v=T[cur][e.dataset.i];if(v)e.textContent=v});document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===cur));try{localStorage.setItem('st-lang',cur)}catch(e){}};
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.l)));
+let start="en";try{start=localStorage.getItem('st-lang')||""}catch(e){}
+if(!start){const n=(navigator.language||"en").slice(0,2);start=T[n]?n:"en"}
+set(start);
+document.getElementById('yr').textContent=new Date().getFullYear();
+const f=document.getElementById('qf');
+f.addEventListener('submit',ev=>{ev.preventDefault();const g=id=>document.getElementById(id).value.trim();const k=L[cur];const t=document.getElementById('q-type');
+const s=[k[8]+" – Stellar Transport","",k[0]+": "+g('q-from'),k[1]+": "+g('q-to'),k[2]+": "+(g('q-date')||"-"),k[3]+": "+t.options[t.selectedIndex].textContent,k[4]+": "+(g('q-pal')||"-"),k[5]+": "+(g('q-kg')||"-")+" kg",k[6]+": "+(g('q-goods')||"-"),k[7]+": "+g('q-co')].join("\n");
+document.getElementById('txt').textContent=s;
+document.getElementById('m').href="mailto:pawel@stellartransport.co.uk?subject="+encodeURIComponent(k[8]+" "+g('q-from')+" → "+g('q-to'))+"&body="+encodeURIComponent(s);
+document.getElementById('w').href="https://wa.me/447412454218?text="+encodeURIComponent(s);
+const o=document.getElementById('out');o.style.display="block";o.scrollIntoView({block:"nearest"})});
+document.getElementById('cp').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(document.getElementById('txt').textContent);e.target.textContent="✓"}catch(x){}});
+let hv="FTL";
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{hv=b.dataset.v;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+document.getElementById('hq').addEventListener('submit',ev=>{ev.preventDefault();document.getElementById('q-from').value=document.getElementById('h-from').value;document.getElementById('q-to').value=document.getElementById('h-to').value;document.getElementById('q-type').value=hv==="LTL"?"LTL":"FTL";if(hv==="REF"){const g=document.getElementById('q-goods');if(!g.value)g.value="Reefer / temperature controlled: ";}document.getElementById('quote').scrollIntoView();document.getElementById('q-date').focus({preventScroll:true})});
+}
+</script>
+</body>
+</html>
