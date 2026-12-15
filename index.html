@@ -267,6 +267,7 @@ nav .in{display:flex;align-items:center;gap:24px;min-height:68px;flex-wrap:wrap}
 .quote{background:linear-gradient(135deg,#06142b,#0e3470);color:#fff}
 .quote .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px}
 .quote .intro{color:#b9c6dc}
+.qnote{grid-column:1/-1;margin:0;font-size:14px;color:#b9c6dc;line-height:1.5}
 .contact{display:grid;gap:18px;margin-top:28px}
 .contact a{font-weight:600;font-size:20px;text-decoration:none;border-bottom:2px solid #ffffff70}
 .contact small{display:block;color:#9fb3d1;font-size:14px}
@@ -287,21 +288,38 @@ textarea{min-height:90px;resize:vertical}
    <h2 data-i="q_h">Get a quote</h2>
    <p class="intro" data-i="q_p">Fill in the form and send it by email or WhatsApp. We reply in writing, usually the same working day.</p>
    <div class="contact">
-    <div><small data-i="q_e">Email</small><a href="mailto:pawel@stellartransport.co.uk">pawel@stellartransport.co.uk</a></div>
+    <div><small data-i="q_e">Email</small><a href="mailto:office@stellartransport.co.uk">office@stellartransport.co.uk</a></div>
     <div><small>WhatsApp</small><a href="https://wa.me/447412454218">+44 7412 454218</a></div>
     <div><small data-i="q_l">Service languages</small><b>English · Polski · Deutsch · Français</b></div>
     <div><small data-i="q_t">Phone and WhatsApp</small><b>English · Polski</b></div>
    </div>
   </div>
   <form id="qf">
-   <label for="q-from"><span data-i="q1">Loading place</span><input id="q-from" required placeholder="Poznań, PL"></label>
-   <label for="q-to"><span data-i="q2">Delivery place</span><input id="q-to" required placeholder="Southampton, UK"></label>
-   <label for="q-date"><span data-i="q3">Loading date</span><input id="q-date" type="date"></label>
-   <label for="q-type"><span data-i="q4">Load</span><select id="q-type"><option value="FTL" data-i="o1">Full load (FTL)</option><option value="LTL" data-i="o2">Part load (pallets)</option></select></label>
-   <label for="q-pal"><span data-i="q5">Pallets</span><input id="q-pal" inputmode="numeric" placeholder="10"></label>
-   <label for="q-kg"><span data-i="q6">Weight (kg)</span><input id="q-kg" inputmode="numeric" placeholder="6000"></label>
-   <label class="w" for="q-goods"><span data-i="q7">Goods and notes (ADR, tail lift, temperature…)</span><textarea id="q-goods"></textarea></label>
-   <label class="w" for="q-co"><span data-i="q8">Your company and email</span><input id="q-co" required></label>
+   <label for="q-from"><span data-i="q1">Loading place</span><input id="q-from" data-k required placeholder="Poznań, PL"></label>
+   <label for="q-to"><span data-i="q2">Delivery place</span><input id="q-to" data-k required placeholder="Southampton, UK"></label>
+   <label for="q-fpc"><span data-i="qpc1">Loading country and postcode</span><input id="q-fpc" data-k required placeholder="PL 60-001"></label>
+   <label for="q-tpc"><span data-i="qpc2">Delivery country and postcode</span><input id="q-tpc" data-k required placeholder="GB SO15 1AA"></label>
+   <label for="q-date"><span data-i="q3">Loading date</span><input id="q-date" data-k type="date"></label>
+   <label for="q-ddate"><span data-i="qd1">Delivery date</span><input id="q-ddate" data-k type="date"></label>
+   <label for="q-lt"><span data-i="qd2">Loading hours</span><input id="q-lt" data-k placeholder="08:00–14:00"></label>
+   <label for="q-ut"><span data-i="qd3">Delivery hours / booking slot</span><input id="q-ut" data-k placeholder="06:00–12:00"></label>
+   <label for="q-type"><span data-i="q4">Load</span><select id="q-type" data-k><option value="FTL" data-i="o1">Full load (FTL)</option><option value="LTL" data-i="o2">Part load (pallets)</option></select></label>
+   <label for="q-veh"><span data-i="qv">Vehicle / trailer</span><select id="q-veh" data-k><option value="" data-i="v0">Any suitable</option><option value="CS" data-i="v1">Curtainsider</option><option value="DD" data-i="v2">Double deck</option><option value="REF" data-i="v3">Reefer (temperature controlled)</option><option value="HOOK" data-i="v4">Meat-hanging reefer (hooks)</option><option value="CON" data-i="v5">Container 20′ / 40′ / 45′</option><option value="FLAT" data-i="v6">Flatbed / low loader</option><option value="BOX" data-i="v7">Box trailer</option><option value="TIP" data-i="v8">Tipper</option><option value="VAN" data-i="v9">Rigid truck or van</option></select></label>
+   <label for="q-form"><span data-i="qg">Goods are</span><select id="q-form" data-k><option value="PAL" data-i="g1">On pallets</option><option value="HANG" data-i="g2">Hanging (carcasses on hooks)</option><option value="LOOSE" data-i="g3">Loose / boxes / cartons</option><option value="LONG" data-i="g4">Long or oversized items</option><option value="BULK" data-i="g5">Bulk</option></select></label>
+   <label for="q-pt"><span data-i="qpt">Pallet type</span><select id="q-pt" data-k><option value="" data-i="p0">–</option><option value="EUR" data-i="p1">EUR 120×80</option><option value="UK" data-i="p2">UK / industrial 120×100</option><option value="MIX" data-i="p3">Mixed / other</option></select></label>
+   <label for="q-pal"><span data-i="q5">Pallets / pieces</span><input id="q-pal" data-k inputmode="numeric" placeholder="10"></label>
+   <label for="q-st"><span data-i="qst">Stackable</span><select id="q-st" data-k><option value="" data-i="p0">–</option><option value="Y" data-i="yes">Yes</option><option value="N" data-i="no">No</option></select></label>
+   <label for="q-kg"><span data-i="q6">Weight (kg)</span><input id="q-kg" data-k inputmode="numeric" placeholder="6000"></label>
+   <label for="q-ldm"><span data-i="qldm">Loading metres (LDM) or size</span><input id="q-ldm" data-k placeholder="4.8 / 120×80×160 cm"></label>
+   <label for="q-temp"><span data-i="qtemp">Temperature (°C)</span><input id="q-temp" data-k placeholder="0 – +4"></label>
+   <label for="q-adr"><span data-i="qadr">Dangerous goods (ADR)</span><select id="q-adr" data-k><option value="N" data-i="no">No</option><option value="Y" data-i="adr1">Yes – UN number and class in notes</option></select></label>
+   <label for="q-cus"><span data-i="qcus">Customs (UK ⇄ EU)</span><select id="q-cus" data-k><option value="" data-i="c0">Not needed / not sure</option><option value="ST" data-i="c1">Please arrange it</option><option value="OWN" data-i="c2">We use our own agent</option></select></label>
+   <label for="q-val"><span data-i="qval">Goods value (optional)</span><input id="q-val" data-k placeholder="£ / €"></label>
+   <label class="w" for="q-req"><span data-i="qreq">Loading / unloading requirements</span><input id="q-req" data-k placeholder="tail lift, side loading, forklift on site, ref. number…"></label>
+   <label class="w" for="q-goods"><span data-i="q7">Goods description and notes</span><textarea id="q-goods" data-k></textarea></label>
+   <label for="q-co"><span data-i="q8">Company and contact name</span><input id="q-co" data-k required></label>
+   <label for="q-em"><span data-i="qem">Email / phone</span><input id="q-em" data-k required></label>
+   <p class="w qnote" data-i="qnote">The price is based on these details. Please add everything you know – waiting time, extra drops, a different weight or ADR found later can change the price.</p>
    <div class="cta" style="grid-column:1/-1"><button class="btn p" type="submit" data-i="q9">Prepare my request</button></div>
    <div class="out" id="out">
     <pre id="txt"></pre>
@@ -326,7 +344,7 @@ footer .c{grid-column:1/-1;border-top:1px solid #ffffff1c;padding-top:18px;font-
  <div class="in">
   <div><b>Stellar Transport Ltd</b><p>5 Arrow Close<br>Southampton SO19 9TR<br>United Kingdom</p></div>
   <div><b data-i="ft1">Company details</b><p><span data-i="ft2">Registered in England and Wales</span>, no. 15809530<br>VAT GB 470 3644 96<br>EORI GB470364496000</p></div>
-  <div><b data-i="ft3">Contact</b><p>pawel@stellartransport.co.uk<br>WhatsApp +44 7412 454218</p></div>
+  <div><b data-i="ft3">Contact</b><p>office@stellartransport.co.uk<br>WhatsApp +44 7412 454218</p></div>
   <div><b data-i="ft4">Terms</b><p data-i="ft5">All services are provided under our Terms of Business, sent with every quotation.</p></div>
   <div class="c"><span>© <span id="yr">2026</span> Stellar Transport Ltd</span><span>stellartransport.co.uk</span></div>
  </div>
@@ -345,6 +363,9 @@ fr:{nav1:"Services",nav2:"Itinéraires",nav3:"Méthode",nav4:"Devis",h1:"Votre f
 Object.assign(T.de,{q_t:"Telefon und WhatsApp",e7:"Fleischhängekühler",e7d:"Fleischschienen, Hälften am Haken",e8:"Kipper",e8d:"Schüttgut, Zuschlagstoffe, Getreide",hq_h:"Preis in wenigen Minuten",hq_r:"Kühlung",hq_b:"Weiter",hq_s:"Schriftliches Angebot per E-Mail oder WhatsApp, meist am selben Werktag.",tg1:"Plane · Doppelstock · Kühlung · Container",nav5:"Auflieger",e_h:"Jeder Auflieger, den Ihre Ladung braucht",e_p:"Über unser Partnernetzwerk finden wir das passende Equipment für jede Ladung.",e1:"Planenauflieger",e1d:"33 Paletten, Seitenbeladung",e2:"Doppelstock",e2d:"bis 52 Paletten (UK)",e3:"Kühlauflieger",e3d:"temperaturgeführt",e4:"Container",e4d:"20′ / 40′ / 45′, Hafentransporte",e5:"Pritsche / Flatbed",e5d:"Stahl, Maschinen, Übermaß",e6:"Solo-LKW und Transporter",e6d:"kleine und eilige Ladungen",s1p:"Ein ganzer Auflieger für Ihre Ware – bis 24 Tonnen oder 33 Paletten, im UK-Doppelstock bis 52, direkt von der Beladung zur Entladung."});
 Object.assign(T.pl,{q_t:"Telefon i WhatsApp",e7:"Chłodnia z hakami",e7d:"półtusze na hakach, szyny do mięsa",e8:"Wywrotka",e8d:"kruszywa, materiały sypkie, zboże",hq_h:"Wycena w kilka minut",hq_r:"Chłodnia",hq_b:"Dalej",hq_s:"Oferta na piśmie mailem lub przez WhatsApp, zwykle tego samego dnia roboczego.",tg1:"Firanka · Double deck · Chłodnia · Kontener",nav5:"Naczepy",e_h:"Każda naczepa, jakiej potrzebuje Twój ładunek",e_p:"Dzięki sieci partnerów dobieramy właściwy sprzęt do każdego ładunku.",e1:"Firanka",e1d:"33 palety, załadunek z boku",e2:"Double deck",e2d:"do 52 palet (UK)",e3:"Chłodnia",e3d:"kontrolowana temperatura",e4:"Kontener",e4d:"20′ / 40′ / 45′, przewozy portowe",e5:"Platforma / flatbed",e5d:"stal, maszyny, ponadgabaryty",e6:"Solówka i bus",e6d:"małe i pilne ładunki",s1p:"Cała naczepa tylko na Twój towar – do 24 ton lub 33 palet, a w UK double deck do 52, bezpośrednio z załadunku na rozładunek."});
 Object.assign(T.fr,{q_t:"Téléphone et WhatsApp",e7:"Frigo viande pendue",e7d:"rails à viande, carcasses sur crochets",e8:"Benne",e8d:"granulats, vrac, céréales",hq_h:"Un prix en quelques minutes",hq_r:"Frigo",hq_b:"Continuer",hq_s:"Devis écrit par e-mail ou WhatsApp, en général le jour ouvré même.",tg1:"Tautliner · Double plancher · Frigo · Conteneur",nav5:"Remorques",e_h:"La remorque qu'il faut pour chaque chargement",e_p:"Grâce à notre réseau de partenaires, nous trouvons l'équipement adapté à chaque envoi.",e1:"Tautliner",e1d:"33 palettes, chargement latéral",e2:"Double plancher",e2d:"jusqu'à 52 palettes (UK)",e3:"Frigorifique",e3d:"température dirigée",e4:"Conteneur",e4d:"20′ / 40′ / 45′, transports portuaires",e5:"Plateau",e5d:"acier, machines, hors gabarit",e6:"Porteur et utilitaire",e6d:"petits envois et urgences",s1p:"Une semi-remorque entière pour vos marchandises – jusqu'à 24 tonnes ou 33 palettes, 52 en double plancher au Royaume-Uni, en direct du chargement à la livraison."});
+Object.assign(T.pl,{qpc1:"Kraj i kod pocztowy załadunku",qpc2:"Kraj i kod pocztowy rozładunku",q3:"Data załadunku",qd1:"Data rozładunku",qd2:"Godziny załadunku",qd3:"Godziny rozładunku / awizacja",q5:"Palety / sztuki",qv:"Pojazd / naczepa",v0:"Dowolny odpowiedni",v1:"Firanka",v2:"Double deck",v3:"Chłodnia (kontrolowana temperatura)",v4:"Chłodnia z hakami (mięso wiszące)",v5:"Kontener 20′ / 40′ / 45′",v6:"Platforma / niskopodwoziowa",v7:"Kontener (izoterma, box)",v8:"Wywrotka",v9:"Solówka lub bus",qg:"Towar jest",g1:"Na paletach",g2:"Wiszący (półtusze na hakach)",g3:"Luzem / w kartonach / skrzynkach",g4:"Długi lub ponadgabarytowy",g5:"Sypki",qpt:"Rodzaj palet",p1:"EUR 120×80",p2:"UK / przemysłowe 120×100",p3:"Mieszane / inne",qst:"Piętrowanie",yes:"Tak",no:"Nie",qldm:"Metry ładowne (LDM) lub wymiary",qtemp:"Temperatura (°C)",qadr:"Towar niebezpieczny (ADR)",adr1:"Tak – numer UN i klasa w uwagach",qcus:"Odprawa celna (UK ⇄ UE)",c0:"Niepotrzebna / nie wiem",c1:"Prosimy zorganizować",c2:"Mamy własną agencję",qval:"Wartość towaru (opcjonalnie)",qreq:"Wymagania przy załadunku / rozładunku",q7:"Opis towaru i uwagi",q8:"Firma i osoba kontaktowa",qem:"E-mail / telefon",qnote:"Cena opiera się na tych danych. Podaj wszystko, co wiesz – czas oczekiwania, dodatkowe punkty, inna waga lub ADR wykryte później mogą zmienić cenę."});
+Object.assign(T.de,{qpc1:"Land und PLZ Beladung",qpc2:"Land und PLZ Entladung",qd1:"Entladedatum",qd2:"Ladezeiten",qd3:"Entladezeiten / Zeitfenster",q5:"Paletten / Stück",qv:"Fahrzeug / Auflieger",v0:"Beliebig geeignet",v1:"Planenauflieger",v2:"Doppelstock",v3:"Kühlauflieger (temperaturgeführt)",v4:"Fleischhängekühler (Haken)",v5:"Container 20′ / 40′ / 45′",v6:"Pritsche / Tieflader",v7:"Kofferauflieger",v8:"Kipper",v9:"Solo-LKW oder Transporter",qg:"Ware ist",g1:"Auf Paletten",g2:"Hängend (Hälften am Haken)",g3:"Lose / Kartons / Kisten",g4:"Lang oder Übermaß",g5:"Schüttgut",qpt:"Palettenart",p1:"EUR 120×80",p2:"UK / Industrie 120×100",p3:"Gemischt / andere",qst:"Stapelbar",yes:"Ja",no:"Nein",qldm:"Lademeter (LDM) oder Maße",qtemp:"Temperatur (°C)",qadr:"Gefahrgut (ADR)",adr1:"Ja – UN-Nummer und Klasse in den Hinweisen",qcus:"Verzollung (UK ⇄ EU)",c0:"Nicht nötig / unklar",c1:"Bitte organisieren",c2:"Eigener Zollagent",qval:"Warenwert (optional)",qreq:"Anforderungen bei Be-/Entladung",q7:"Warenbeschreibung und Hinweise",q8:"Firma und Ansprechpartner",qem:"E-Mail / Telefon",qnote:"Der Preis basiert auf diesen Angaben. Bitte geben Sie alles an – Wartezeit, zusätzliche Stopps, ein anderes Gewicht oder später festgestelltes Gefahrgut können den Preis ändern."});
+Object.assign(T.fr,{qpc1:"Pays et code postal de chargement",qpc2:"Pays et code postal de livraison",qd1:"Date de livraison",qd2:"Horaires de chargement",qd3:"Horaires de livraison / rendez-vous",q5:"Palettes / colis",qv:"Véhicule / remorque",v0:"Tout véhicule adapté",v1:"Tautliner",v2:"Double plancher",v3:"Frigorifique (température dirigée)",v4:"Frigo viande pendue (crochets)",v5:"Conteneur 20′ / 40′ / 45′",v6:"Plateau / porte-engins",v7:"Fourgon",v8:"Benne",v9:"Porteur ou utilitaire",qg:"La marchandise est",g1:"Sur palettes",g2:"Pendue (carcasses sur crochets)",g3:"En vrac / cartons / caisses",g4:"Longue ou hors gabarit",g5:"En vrac (benne)",qpt:"Type de palettes",p1:"EUR 120×80",p2:"UK / industrielle 120×100",p3:"Mixte / autre",qst:"Gerbable",yes:"Oui",no:"Non",qldm:"Mètres de plancher (LDM) ou dimensions",qtemp:"Température (°C)",qadr:"Marchandises dangereuses (ADR)",adr1:"Oui – numéro ONU et classe en remarques",qcus:"Douane (UK ⇄ UE)",c0:"Pas nécessaire / ne sais pas",c1:"Merci de l'organiser",c2:"Nous avons notre agent",qval:"Valeur des marchandises (option)",qreq:"Exigences au chargement / à la livraison",q7:"Description et remarques",q8:"Société et contact",qem:"E-mail / téléphone",qnote:"Le prix repose sur ces informations. Indiquez tout ce que vous savez – attente, arrêts supplémentaires, poids différent ou ADR découvert plus tard peuvent modifier le prix."});
 const EN={};
 document.querySelectorAll('[data-i]').forEach(e=>EN[e.dataset.i]=e.textContent);
 T.en=EN;
@@ -357,16 +378,18 @@ if(!start){const n=(navigator.language||"en").slice(0,2);start=T[n]?n:"en"}
 set(start);
 document.getElementById('yr').textContent=new Date().getFullYear();
 const f=document.getElementById('qf');
-f.addEventListener('submit',ev=>{ev.preventDefault();const g=id=>document.getElementById(id).value.trim();const k=L[cur];const t=document.getElementById('q-type');
-const s=[k[8]+" – Stellar Transport","",k[0]+": "+g('q-from'),k[1]+": "+g('q-to'),k[2]+": "+(g('q-date')||"-"),k[3]+": "+t.options[t.selectedIndex].textContent,k[4]+": "+(g('q-pal')||"-"),k[5]+": "+(g('q-kg')||"-")+" kg",k[6]+": "+(g('q-goods')||"-"),k[7]+": "+g('q-co')].join("\n");
+f.addEventListener('submit',ev=>{ev.preventDefault();const g=id=>document.getElementById(id).value.trim();const k=L[cur];
+const lines=[k[8]+" – Stellar Transport",""];
+f.querySelectorAll('[data-k]').forEach(el=>{const lab=el.closest('label').querySelector('span').textContent;let v=el.tagName==="SELECT"?(el.value?el.options[el.selectedIndex].textContent:""):el.value.trim();if(v)lines.push(lab+": "+v)});
+const s=lines.join("\n");
 document.getElementById('txt').textContent=s;
-document.getElementById('m').href="mailto:pawel@stellartransport.co.uk?subject="+encodeURIComponent(k[8]+" "+g('q-from')+" → "+g('q-to'))+"&body="+encodeURIComponent(s);
+document.getElementById('m').href="mailto:office@stellartransport.co.uk?subject="+encodeURIComponent(k[8]+" "+g('q-fpc')+" "+g('q-from')+" → "+g('q-tpc')+" "+g('q-to'))+"&body="+encodeURIComponent(s);
 document.getElementById('w').href="https://wa.me/447412454218?text="+encodeURIComponent(s);
 const o=document.getElementById('out');o.style.display="block";o.scrollIntoView({block:"nearest"})});
 document.getElementById('cp').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(document.getElementById('txt').textContent);e.target.textContent="✓"}catch(x){}});
 let hv="FTL";
 document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{hv=b.dataset.v;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
-document.getElementById('hq').addEventListener('submit',ev=>{ev.preventDefault();document.getElementById('q-from').value=document.getElementById('h-from').value;document.getElementById('q-to').value=document.getElementById('h-to').value;document.getElementById('q-type').value=hv==="LTL"?"LTL":"FTL";if(hv==="REF"){const g=document.getElementById('q-goods');if(!g.value)g.value="Reefer / temperature controlled: ";}document.getElementById('quote').scrollIntoView();document.getElementById('q-date').focus({preventScroll:true})});
+document.getElementById('hq').addEventListener('submit',ev=>{ev.preventDefault();document.getElementById('q-from').value=document.getElementById('h-from').value;document.getElementById('q-to').value=document.getElementById('h-to').value;document.getElementById('q-type').value=hv==="LTL"?"LTL":"FTL";if(hv==="REF"){document.getElementById('q-veh').value="REF";}document.getElementById('quote').scrollIntoView();document.getElementById('q-date').focus({preventScroll:true})});
 }
 </script>
 </body>
